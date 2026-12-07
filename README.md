@@ -19,16 +19,17 @@ I build production SaaS: REST APIs, event-driven services and the dashboards cus
 | **[PointsHub](https://github.com/lavitsamson/pointshub-loyalty-saas)** | Multi-tenant loyalty & rewards SaaS: points ledger, tiers, Stripe billing, event-driven worker, and an AI "Ask your data" feature that never writes SQL | Next.js · NestJS · TypeScript · PostgreSQL · Prisma · RabbitMQ · Redis · Stripe |
 | **[SchoolDesk](https://github.com/lavitsamson/schooldesk-laravel)** | Multi-school management SaaS: bulk imports, attendance, report-card PDFs, Stripe fee payments, parent API, GDPR tools, English/German UI | Laravel · Inertia · Vue 3 · MySQL · Redis · Horizon · Pest |
 | **[SiteSentinel](https://github.com/lavitsamson/sitesentinel-security-monitor)** | Passive website security & uptime monitor: TLS, security headers, SPF/DMARC, A–F scoring, incidents and alerts, with built-in SSRF protection | Vue 3 · Express · MongoDB · BullMQ · Docker · Kubernetes |
+| **[E-commerce Microservices](https://github.com/lavitsamson/ecommerce-microservice)** | E-commerce backend of 8 services, each with its own database: an order saga across inventory and payment with compensating steps, a transactional outbox, idempotent consumers, and tracing from the gateway to the confirmation email | Java 21 · Spring Boot · Spring Cloud · Kafka · MySQL · Docker |
 | **[keyset-kit](https://github.com/lavitsamson/keyset-kit)** · [npm](https://www.npmjs.com/package/keyset-kit) | Zero-dependency TypeScript library for cursor (keyset) pagination: Prisma, TypeORM, Mongoose and Express adapters, signed cursors, published benchmarks | TypeScript · Vitest · Testcontainers |
 
-Every project has a one-command local setup, CI, tests, architecture diagrams and written design decisions (`docs/adr`).
+Every project has a one-command local setup, CI, tests, architecture diagrams and written design decisions (ADRs or design notes).
 
 ---
 
 ## 🧰 Tech stack
 
-- **Languages:** TypeScript, JavaScript, PHP, SQL, Python
-- **Backend:** Node.js, Express, NestJS, Laravel, REST APIs, microservices, RabbitMQ, BullMQ, JWT / OAuth 2.0, RBAC
+- **Languages:** TypeScript, JavaScript, PHP, Java, SQL, Python
+- **Backend:** Node.js, Express, NestJS, Laravel, Spring Boot, REST APIs, microservices, RabbitMQ, Kafka, BullMQ, JWT / OAuth 2.0, RBAC
 - **Frontend:** React, Next.js, Redux, Vue.js (Vue 3, Pinia, Vuex, Vuetify), Inertia.js, Livewire, Tailwind CSS
 - **Data:** PostgreSQL, MySQL, MongoDB, Redis, Prisma, TypeORM, Sequelize, Mongoose; query optimisation
 - **DevOps:** Docker, Kubernetes, GitHub Actions, AWS (EC2, S3)
